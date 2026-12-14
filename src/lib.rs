@@ -3,6 +3,10 @@ use std::error::Error;
 use std::fmt;
 use std::vec::Vec;
 
+mod agios_wire;
+pub mod interface;
+mod wire_impls;
+
 /// Compilation status indicating pass or fail verdict.
 /// Uses SCREAMING_CASE variants per Rust enum conventions for C-style enums.
 #[derive(Debug, Clone, Copy, PartialEq)]
